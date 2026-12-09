@@ -1,0 +1,21 @@
+# Savings Planner (Android)
+
+A free savings planner for Canadians. Enter your income, budget and accounts and it shows:
+
+- **Your plan:** where your savings could be by your goal year at 4%, 5% and 7% returns, in future and today's dollars
+- **Am I on track?** Your real balances compared with the plan
+- **Contribution room:** TFSA, FHSA and RRSP room, over-contribution warnings and deadlines
+- **RRSP refund slider:** how much 2026 tax an RRSP contribution saves (Ontario)
+- **Budget:** planned vs. actual, including a paycheque plan for biweekly pay
+- **History:** your contributions replayed through real S&P 500 history in Canadian dollars, buy-and-hold vs. a 10-month moving-average rule
+- **Guaranteed options:** today's best GIC and savings rates, refreshed weekly
+
+## Install
+
+1. On an Android phone, open the **[latest release](https://github.com/dclaverty-personal/savings-planner-app/releases/latest)** and download **savings-planner.apk**.
+2. Open the file. If Android asks, allow your browser or files app to install unknown apps.
+3. The app starts with an example profile. Change it on the **Profile** tab. Your data stays on your phone.
+
+New versions install over the old one and keep your data. Uninstalling deletes it, so use **Profile → Copy profile JSON** as a backup.
+
+*For learning and planning, not financial advice. Tax rules and limits are for 2026; confirm your room in CRA My Account.*
