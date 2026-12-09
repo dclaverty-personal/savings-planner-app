@@ -12,7 +12,7 @@ A free savings planner for Canadians. Enter your income, budget and accounts and
 
 ## Install
 
-1. On an Android phone, open the **[latest release](https://github.com/dclaverty-personal/savings-planner-app/releases/latest)** and download **savings-planner.apk**.
+1. On an Android phone, open the **[latest release](https://github.com/dclaverty-personal/savings-planner-app/releases/latest)** and download the **savings-planner-*version*.apk** file.
 2. Open the file. If Android asks, allow your browser or files app to install unknown apps.
 3. The app starts with an example profile. Change it on the **Profile** tab. Your data stays on your phone.
 
