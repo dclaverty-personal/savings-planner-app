@@ -10,7 +10,11 @@ A free savings planner for Canadians. Enter your income, budget and accounts and
 - **History:** your contributions replayed through real S&P 500 history in Canadian dollars, buy-and-hold vs. a 10-month moving-average rule
 - **Guaranteed options:** today's best GIC and savings rates, refreshed weekly
 
-## Install
+## Try it in your browser
+
+**https://dclaverty-personal.github.io/savings-planner-app/**: the same app on the web, starting with the example profile. Anything you change is saved in that browser only. Works in current Chrome, Edge, Firefox and Safari.
+
+## Install on Android
 
 1. On an Android phone, open the **[latest release](https://github.com/dclaverty-personal/savings-planner-app/releases/latest)** and download the **savings-planner-*version*.apk** file.
 2. Open the file. If Android asks, allow your browser or files app to install unknown apps.
