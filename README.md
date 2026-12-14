@@ -6,6 +6,7 @@ A free savings planner for Canadians. Enter your income, budget and accounts and
 - **Your plan:** where your savings could be by your goal year at 5%, 7% and 9% returns (you can change these), in future and today's dollars
 - **Am I on track?** Your real balances compared with the plan
 - **Contribution room:** TFSA, FHSA and RRSP room, over-contribution warnings and deadlines
+- **Tax rules** — Browse Ontario rates, Canadian account limits and your estimated refund by year.
 - **RRSP refund slider:** how much 2026 tax an RRSP contribution saves (Ontario)
 - **Budget:** planned vs. actual, including a paycheque plan for biweekly pay
 - **History:** your contributions replayed through real S&P 500 history in Canadian dollars, buy-and-hold vs. a 10-month moving-average rule
