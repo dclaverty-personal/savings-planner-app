@@ -1,7 +1,8 @@
-# Savings Planner (Android)
+# Savings Planner for Android and the web
 
 A free savings planner for Canadians. Enter your income, budget and accounts and it shows:
 
+- **Profiles** — Use the seven-step wizard to create and switch between separate plans, from a first job to the last ten working years.
 - **Your plan:** where your savings could be by your goal year at 5%, 7% and 9% returns (you can change these), in future and today's dollars
 - **Am I on track?** Your real balances compared with the plan
 - **Contribution room:** TFSA, FHSA and RRSP room, over-contribution warnings and deadlines
@@ -18,8 +19,8 @@ A free savings planner for Canadians. Enter your income, budget and accounts and
 
 1. On an Android phone, open the **[latest release](https://github.com/dclaverty-personal/savings-planner-app/releases/latest)** and download the **savings-planner-*version*.apk** file.
 2. Open the file. If Android asks, allow your browser or files app to install unknown apps.
-3. The app starts with an example profile ("Rich", a 21-year-old in Ontario saving for a first home). Change it to your own on the **Profile** tab, or **Reset/Load** a profile file. Your data stays on your phone.
+3. The app starts with an example profile ("Rich", a 21-year-old in Ontario saving for a first home). Open **Profile** to create your own plan or load a backup. Your data stays on your phone.
 
-New versions install over the old one and keep your data. Uninstalling deletes it, so use **Profile → Save profile to a file** to keep a dated backup (and **Load profile from a file** to restore it).
+New versions install over the old one and keep your data. Uninstalling deletes it, so use **Profile → Save profile to a file** for each profile to keep a dated backup (and **Load profile from a file** to restore it).
 
 *For learning and planning, not financial advice. Tax rules and limits are for 2026; confirm your room in CRA My Account.*
